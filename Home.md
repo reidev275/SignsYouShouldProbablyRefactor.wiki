@@ -1,4 +1,4 @@
-1.	You have a method that accepts more than 2 parameters
+1. [You have a method that accepts more than 2 parameters](https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-a-method-that-accepts-more-than-2-parameters)
 2.	You have public methods not implementing an interface
 3.	You are using inheritance
 4.	You are only using a portion of an arguments members
