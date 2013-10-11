@@ -10,3 +10,4 @@
 10.	You have a class with more than 50 lines of code
 11.	You are calling a member of a member (i.e.  myObject.Property.ChildProperty)
 12.	You have a class that has to implement IDisposable
+13.     You are using the "new" keyword
