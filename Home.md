@@ -1,7 +1,7 @@
 1. [You have a method that accepts more than 2 parameters](https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-a-method-that-accepts-more-than-2-parameters)
 2.	You have public methods not implementing an interface
 3.	You are using inheritance
-4.	You are only using a portion of an arguments members
+4.	You are only using a portion of an arguments members (Law of Demeter)
 5.	You don't have null checks as the first line(s) in a public method
 6.	You have a switch statement
 7.	You are using the else keyword
