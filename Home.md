@@ -11,3 +11,4 @@
 11.	You are calling a member of a member (i.e.  myObject.Property.ChildProperty)
 12.	You have a class that has to implement IDisposable
 13.     You are using the "new" keyword
+14.     You have abbreviated variable names
