@@ -9,7 +9,7 @@
  
 #### Resolved
 ```csharp
-void AddUser(User userToAdd)
+void AddUser(IUser userToAdd)
 
 interface IUser
 {
