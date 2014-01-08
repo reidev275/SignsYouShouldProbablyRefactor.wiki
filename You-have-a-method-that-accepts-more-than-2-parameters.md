@@ -11,10 +11,11 @@
 ```csharp
 void AddUser(User userToAdd)
 
-class User
+interface IUser
 {
-  public string Username { get; set; }
-  public string Password { get; set; }
-  public int Age { get; set; }
+  string Username { get; set; }
+  string Password { get; set; }
+  int Age { get; set; }
 }
 ```
+
