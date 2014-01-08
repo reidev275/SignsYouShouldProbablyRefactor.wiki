@@ -23,6 +23,8 @@ class PizzaBaker : IBaker
 2. Code that calls the non interface method must be dealing with the concrete class rather than utilizing polymorphism.
  
 #### Resolved
+We could choose to add a method to IBaker or we could create a new interface.  In this contrived example I created a new interface so that the Interface Segregation Principal is followed.
+
 ```csharp
 interface IBaker
 {
