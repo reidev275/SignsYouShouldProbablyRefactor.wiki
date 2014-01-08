@@ -1,3 +1,5 @@
+A list of signs that you should probably refactor.  This list is in no particular order and is designed to be somewhat controversial.  Are there times when breaking one of these is warranted?  Sure, that's why the title is "Signs you should **probably** refactor"
+
 1. [You have a method that accepts more than 2 parameters](https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-a-method-that-accepts-more-than-2-parameters)
 2.	[You have public methods not implementing an interface]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-public-methods-not-implementing-an-interface)
