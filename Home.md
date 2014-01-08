@@ -5,7 +5,8 @@ A list of signs that you should probably refactor.  This list is in no particula
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-public-methods-not-implementing-an-interface)
 3.	[You are using inheritance]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-using-inheritance)
-4.	You are only using a portion of an arguments members (Law of Demeter)
+4.	[You are only using a portion of an arguments members]
+(https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-only-using-a-portion-of-an-arguments-members)
 5.	You don't have null checks as the first line(s) in a public method
 6.	You have a switch statement
 7.	You are using the else keyword
