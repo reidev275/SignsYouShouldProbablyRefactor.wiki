@@ -1,7 +1,7 @@
 Also known as the [Law of Demeter] (http://en.wikipedia.org/wiki/Law_of_Demeter). 
 
 #### Example
-Here we have a property listing poco containing data related to a specific real estate property listing.  We then have a geocode method which takes address, city, state, and postal code into consideration to populate the Latitude and Longitude properties on the PropertyListing object.  The issue here is that the Geocode method has no need of properties like Price, Bedrooms, or any other features of the PropertyListing.
+Here we have a property listing poco containing data related to a specific real estate property listing.  We then have a geocode method which takes address, city, state, and postal code into consideration to populate the `Latitude` and `Longitude` properties on the `PropertyListing` object.  The issue here is that the `Geocode` method has no need of properties like `Price`, `Bedrooms`, or any other features of the `PropertyListing`.
 
  ```csharp
 class PropertyListing
