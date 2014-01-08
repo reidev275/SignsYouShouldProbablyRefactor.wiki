@@ -23,11 +23,11 @@ class Geocoder
 }
  ```
 #### Why is this bad? 
-1. We are exposing properties to potential volatility because the Geocode method could have buggy code that mistakenly updated the Price of the listing whenever it was geocoded.
+1. We are exposing properties to potential volatility because the `Geocode` method could have buggy code that mistakenly updated the `Price` of the listing whenever it was geocoded.
 2. We are not following the Interface Segregation Principal
  
 #### Resolved
-We simply create an interface for the minimal set of properties the Geocode method needs and have our PropertyListing class implement the interface.  We can now have any number of other concrete types of IGeocodable objects (real estate agent office locations, nearby schools, etc..)
+We simply create an interface for the minimal set of properties the `Geocode` method needs and have our `PropertyListing` class implement the interface.  We can now have any number of other concrete types of `IGeocodable` objects (real estate agent office locations, nearby schools, etc..)
 
  ```csharp
 interface IGeocodable
