@@ -17,7 +17,7 @@ class DimmerSwitch : LightSwitch
 2. Any change to LightSwitch also changes DimmerSwitch.  This breaks the Open Closed Principal because a change to one class has a direct impact on another class.
  
 #### Resolved
-By using constructor injection we are able to encapsulate all switch logic behind the ISwitch interface which affords us code reuse and follows DRY principals while still decoupling DimmerSwitch from a base class.
+By using the decorator pattern we are able to encapsulate all switch logic behind the ISwitch interface which affords us code reuse and follows DRY principals while still decoupling DimmerSwitch from a base class.
 ```csharp
 
 interface ISwitch
@@ -26,7 +26,7 @@ interface ISwitch
   void TurnOff();
 }
 
-class DimmerSwitch
+class DimmerSwitch : ISwitch
 {
   readonly ISwitch _switch;
   public DimmerSwitch(ISwitch switch)
@@ -36,5 +36,13 @@ class DimmerSwitch
   }
   public int Lighten() { ... }
   public int Darken() { ... }
+  public void TurnOn()
+  {
+    _switch.TurnOn();
+  }
+  public void TurnOff()
+  {
+    _switch.TurnOff();
+  }
 }
 ```
