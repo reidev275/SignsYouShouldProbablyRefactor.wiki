@@ -34,8 +34,7 @@ class DimmerSwitch : ISwitch
     if (switch == null) throw new ArgumentNullException("switch");
     _switch = switch;
   }
-  public int Lighten() { ... }
-  public int Darken() { ... }
+  public void SetBrightness(int level) { ... }
   public void TurnOn()
   {
     _switch.TurnOn();
