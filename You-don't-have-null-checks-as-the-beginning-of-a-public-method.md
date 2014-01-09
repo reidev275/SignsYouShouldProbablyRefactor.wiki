@@ -1,0 +1,1 @@
+You don't have null checks as the beginning of a public method
