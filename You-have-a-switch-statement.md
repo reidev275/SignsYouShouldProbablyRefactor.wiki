@@ -17,28 +17,30 @@ switch (color)
 2. If we want to handle a new color we have to add code to process the color and also remember to update the switch statement which violates DRY principals.
  
 #### Resolved
+Several patterns work well to resolve the switch antipattern but they all involve a collection of handler type objects.  In this case I chose a factory pattern, but Chain of Responsibility and Pipeline would also work well.
+
 ```csharp
 interface IColorHandler
 {
-  bool Process();
+  string ColorToHandle { get; }
+  void Process();
 }
 
-class DrawingApp
+class ColorFactory
 {
   readonly IEnumerable<IColorHandler> _colorHandlers;
 
-  public DrawingApp(IEnumerable<IColorHandler> colorHandlers)
+  public ColorFactory(IEnumerable<IColorHandler> colorHandlers)
   {
     if (colorHandlers == null) throw new ArgumentNullException("colorHandlers");
     _colorHandlers = colorHandlers;
   }
 
-  public void SetColor(string color)
+  public IColorHandler GetColorHanlder(string color)
   {
-    foreach (var handler in _colorHandlers)
-    {
-      
-    }
+    return _colorHandlers.First(x => x.ColorToHandle == color);
   }
 }
 ```
+
+
