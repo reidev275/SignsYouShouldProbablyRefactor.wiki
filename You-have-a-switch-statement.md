@@ -20,7 +20,7 @@ switch (color)
 Things like days of the week or months of the year that are collections of logic but will never change the items in the list.  SOLID principals should, as always, still apply.
  
 #### Resolved
-Several patterns work well to resolve the switch antipattern but they all involve a collection of handler type objects.  In this case I chose a factory pattern, but Chain of Responsibility and Pipeline would also work well.
+Several patterns work well to resolve the switch antipattern but they all involve a collection of handler type objects.  In this case I chose a factory pattern, but Chain of Responsibility and Pipeline could also work well.
 
 ```csharp
 interface IColorHandler
