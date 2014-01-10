@@ -15,6 +15,9 @@ switch (color)
 #### Why is this bad? 
 1. If we have already identified that code can change along a specific seam we should protect ourselves against future change along the seam to align with the Open/Closed principal.
 2. If we want to handle a new color we have to add code to process the color and also remember to update the switch statement which violates DRY principals.
+
+#### Caveats
+Things like days of the week or months of the year that are collections of logic but will never change the items in the list.  SOLID principals should, as always, still apply.
  
 #### Resolved
 Several patterns work well to resolve the switch antipattern but they all involve a collection of handler type objects.  In this case I chose a factory pattern, but Chain of Responsibility and Pipeline would also work well.
