@@ -25,15 +25,14 @@ Several patterns work well to resolve the switch antipattern but they all involv
 ```csharp
 interface IColorHandler
 {
-  string ColorToHandle { get; }
   void Process();
 }
 
 class ColorFactory
 {
-  readonly IEnumerable<IColorHandler> _colorHandlers;
+  readonly IDictionary<string, IColorHandler> _colorHandlers;
 
-  public ColorFactory(IEnumerable<IColorHandler> colorHandlers)
+  public ColorFactory(IDictionary<string, IColorHandler> colorHandlers)
   {
     if (colorHandlers == null) throw new ArgumentNullException("colorHandlers");
     _colorHandlers = colorHandlers;
@@ -41,7 +40,7 @@ class ColorFactory
 
   public IColorHandler GetColorHanlder(string color)
   {
-    return _colorHandlers.First(x => x.ColorToHandle == color);
+    return _colorHandlers.First(x => x.Key == color);
   }
 }
 ```
