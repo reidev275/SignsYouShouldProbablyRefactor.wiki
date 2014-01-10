@@ -9,7 +9,8 @@ A list of signs that you should probably refactor.  This list is in no particula
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-only-using-a-portion-of-an-argument's-members)
 5.	[You don't have null checks as the beginning of a public method]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-don't-have-null-checks-as-the-beginning-of-a-public-method)
-6.	You have a switch statement
+6.	[You have a switch statement]
+(https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-a-switch-statement)
 7.	You are using the else keyword
 8.	You have an enum
 9.	You have a method with more than 5 lines of code
