@@ -7,15 +7,8 @@ interface IBaker
 
 class PizzaBaker : IBaker
 {
-  public void Bake()
-  {
-    ...
-  }
-
-  public void AddToppings()
-  {
-    ...
-  }
+  public void Bake() { ... }
+  public void AddToppings() { ... }
 }
  ```
 #### Why is this bad? 
@@ -38,14 +31,7 @@ interface IPizzaTopper
 
 class PizzaBaker : IBaker, IPizzaTopper
 {
-  public void Bake()
-  {
-    ...
-  }
-
-  public void AddToppings()
-  {
-    ...
-  }
+  public void Bake() { ... }
+  public void AddToppings() { ... }
 }
 ```
