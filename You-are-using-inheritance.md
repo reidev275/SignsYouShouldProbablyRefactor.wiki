@@ -30,7 +30,7 @@ interface IWebRequestor
   public WebResponse IssueWebRequest(WebRequest request) { ... }
 }
 
-class TwitterRepository : WebRequestor
+class TwitterRepository
 {
   readonly IWebRequestor _webRequestor;
   public TwitterRepository(IWebRequestor webRequestor)
