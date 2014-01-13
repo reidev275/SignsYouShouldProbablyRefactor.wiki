@@ -1,47 +1,48 @@
 #### Example
  ```csharp
-class LightSwitch
+class WebRequestor
 {
-  public void TurnOn() { ... }
-  public void TurnOff() { ... }
+  public WebResponse IssueWebRequest(WebRequest request) { ... }
 }
 
-class DimmerSwitch : LightSwitch
+class TwitterRepository : WebRequestor
 {
-  public int Lighten() { ... }
-  public int Darken() { ... }
+  public IEnumerable<Tweet> GetTweets()
+  {
+    var request = new WebRequest();
+    var response = IssueWebRequest(request);
+    return response.Data;
+  }
 }
  ```
 #### Why is this bad? 
-1. If within the DimmerSwitch class a call is made to a base class method the location of the method is not apparent.  (Drastically intensified by multiple levels of inheritance)
-2. Any change to LightSwitch also changes DimmerSwitch.  This breaks the Open Closed Principal because a change to one class has a direct impact on another class.
+1. From `TwitterRepository` the context of `IssueWebRequest` is not apparent.  This is drastically intensified by multiple levels of inheritance.
+2. Any change to `WebRequestor` explicitly changes `TwitterRepository`.  This breaks the Open Closed Principal because a change to one class has a direct impact on another class.
+3. We'd prefer to use composition over inheritance
  
 #### Resolved
-By using the decorator pattern we are able to encapsulate all switch logic behind the ISwitch interface which affords us code reuse and follows DRY principals while still decoupling DimmerSwitch from a base class.
+By using constructor injection we can give `TwitterRepository` the ability to issue web requests without it having to be a `WebRequestor`.
+
 ```csharp
 
-interface ISwitch
+interface IWebRequestor
 {
-  void TurnOn();
-  void TurnOff();
+  public WebResponse IssueWebRequest(WebRequest request) { ... }
 }
 
-class DimmerSwitch : ISwitch
+class TwitterRepository : WebRequestor
 {
-  readonly ISwitch _switch;
-  public DimmerSwitch(ISwitch switch)
+  readonly IWebRequestor _webRequestor;
+  public TwitterRepository(IWebRequestor webRequestor)
   {
-    if (switch == null) throw new ArgumentNullException("switch");
-    _switch = switch;
+    _webRequestor = webRequestor;
   }
-  public void SetBrightness(int level) { ... }
-  public void TurnOn()
+
+  public IEnumerable<Tweet> GetTweets()
   {
-    _switch.TurnOn();
-  }
-  public void TurnOff()
-  {
-    _switch.TurnOff();
+    var request = new WebRequest();
+    var response = _webRequestor.IssueWebRequest(request);
+    return response.Data;
   }
 }
 ```
