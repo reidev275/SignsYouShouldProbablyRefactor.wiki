@@ -1,4 +1,4 @@
-A list of signs that you should probably refactor.  This list is in no particular order and is designed to be somewhat controversial.  Are there times when breaking one or more of these is warranted?  Sure, that's why the title is "Signs you should **probably** refactor".  This list is simply codification of thoughts that go through my head as I develop, refactor, and code review.
+A list of signs that you should probably refactor.  This list is in no particular order and is designed to be somewhat controversial.  Are there times when breaking one or more of these is warranted?  Sure, that's why the title is "Signs you should **probably** refactor".  This list is simply codification of thoughts that go through my head as I write, refactor, and review code.
 
 #### Method Construction
 * [You have a method that accepts more than 2 parameters](https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-a-method-that-accepts-more-than-2-parameters)
