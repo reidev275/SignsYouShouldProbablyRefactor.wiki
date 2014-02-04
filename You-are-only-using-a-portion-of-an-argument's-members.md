@@ -32,10 +32,10 @@ We simply create an interface for the minimal set of properties the `Geocode` me
  ```csharp
 interface IGeocodable
 {
-  string Address { get; set; }
-  string City { get; set; }
-  string State { get; set; }
-  string PostalCode { get; set; }
+  string Address { get; }
+  string City { get; }
+  string State { get; }
+  string PostalCode { get; }
   double Latitude { get; set; }
   double Longitude { get; set; }
 }
@@ -53,8 +53,8 @@ class PropertyListing : IGeocodable
   ...
 }
 
-class Geocoder
+interface IGeocoder
 {
-  void Geocode(IGeocodable geocodable) { ... }
+  void Geocode(IGeocodable geocodable);
 }
  ```
