@@ -62,6 +62,7 @@ interface IBar
 
 public string Trim(string s)
 {
+  if (s == null) throw new ArgumentNullException("s");
   s = s ?? "";
   return s.Trim();
 }
