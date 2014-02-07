@@ -14,8 +14,8 @@ A list of signs that you should probably refactor.  This list is in no particula
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-using-inheritance)
 *	[You have public methods not implementing an interface]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-public-methods-not-implementing-an-interface)
-*       You are using the "new" keyword
 *       You have an instance variable used by few methods
+*       You are using the "new" keyword
 
 #### Encapsulation/Scope
 *	[You don't have null checks as the beginning of a public method]
