@@ -1,11 +1,16 @@
 #### Example
  ```csharp
+public enum Color
+{
+  Red, Blue
+}
+
 switch (color)
 {
-  case "red": 
+  case Color.Red: 
     ProcessRed();
     break;
-  case "blue":
+  case Color.Blue:
     ProcessBlue();
     break;
   default:
@@ -17,7 +22,8 @@ switch (color)
 2. If we want to handle a new color we have to add code to process the color and also remember to update the switch statement which violates DRY principals.
 
 #### Caveats
-Things like days of the week or months of the year that are collections of logic but will never change the items in the list.  SOLID principals should, as always, still apply.  If Thursday can change irrespective of Wednesday then we should still code to specific interfaces to protect ourselves from unnecessary change.
+*  Things like days of the week or months of the year that are collections of logic but will never change the items in the list.  SOLID principals should, as always, still apply.  If Thursday can change irrespective of Wednesday then we should still code to specific interfaces to protect ourselves from unnecessary change.
+*  Using an enum to avoid "stringly" typed code.  Just be aware that the enum has a high probability of needing to be changed in this case.
  
 #### Resolved
 Several patterns work well to resolve the switch antipattern but they all involve a collection of handler type objects.  In this case I chose a factory pattern, but Chain of Responsibility and Pipeline could also work well.
