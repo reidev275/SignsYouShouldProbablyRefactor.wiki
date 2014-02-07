@@ -57,3 +57,13 @@ interface IBar
   void ServeDrink();
 }
  ```
+
+```csharp
+
+public string Trim(string s)
+{
+  s = s ?? "";
+  return s.Trim();
+}
+
+```
