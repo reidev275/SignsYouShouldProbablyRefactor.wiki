@@ -5,7 +5,7 @@ A list of signs that you should probably refactor.  This list is in no particula
 *	[You are only using a portion of an argument's members]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-only-using-a-portion-of-an-argument's-members)
 *	You have a method or class with more than X lines of code
-*       You have abbreviated or ambiguous variable names
+*       [You have abbreviated or ambiguous variable names] (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-abbreviated-or-ambiguous-variable-names)
 
 #### Solid Principals
 *	[You have an enum or a switch statement]
