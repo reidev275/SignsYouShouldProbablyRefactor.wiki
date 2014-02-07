@@ -1,7 +1,8 @@
  ```csharp
-public enum CarMakes
+public enum Colors
 {
-  Acura,
-  Bentley
+  Red,
+  Green,
+  Blue
 }
 ```
