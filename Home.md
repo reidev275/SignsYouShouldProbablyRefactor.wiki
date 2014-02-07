@@ -8,9 +8,8 @@ A list of signs that you should probably refactor.  This list is in no particula
 *       You have abbreviated variable names
 
 #### Solid Principals
-*	[You have a switch statement]
+*	[You have an enum or a switch statement]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-a-switch-statement)
-*	[You have an enum] (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-have-an-enum)
 *	[You are using inheritance]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-using-inheritance)
 *	[You have public methods not implementing an interface]
