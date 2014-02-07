@@ -1,4 +1,14 @@
 #### Example
+
+```csharp
+
+public void Foo(string bar)
+{
+  bar.Trim();
+}
+
+```
+
  ```csharp
 class Server
 {
