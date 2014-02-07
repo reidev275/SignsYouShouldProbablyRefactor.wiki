@@ -8,7 +8,7 @@ class Server
     _bar = bar;
   }
 
-  public void BringDrink()
+  public void DeliverDrink()
   {
     _bar.ServeDrink();
   }
