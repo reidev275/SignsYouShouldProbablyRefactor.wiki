@@ -2,9 +2,9 @@
 
 ```csharp
 
-public void Foo(string bar)
+public string Trim(string s)
 {
-  bar.Trim();
+  return s.Trim();
 }
 
 ```
