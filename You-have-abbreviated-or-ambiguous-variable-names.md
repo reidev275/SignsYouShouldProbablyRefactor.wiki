@@ -1,8 +1,8 @@
-* dtaRcrd     <= you don’t have to buy vowels in development
-* strAcctNm <=  abbreviated and hungarian
-* d <=  no clue what this represents
-* list1 <= probably means there was a list that wasn’t well named 
-* myString <= please leave this to the foo bar baz examples
+* `dtaRcrd`     <= you don’t have to buy vowels in development
+* `strAcctNm` <=  abbreviated and hungarian
+* `d` <=  no clue what this represents
+* `list1` <= probably means there was a list that wasn’t well named 
+* `myString` <= please leave this to the foo bar baz examples
 
 Some great reading material on this topic:
 
