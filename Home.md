@@ -21,8 +21,7 @@ A list of signs that you should probably refactor.  This list is in no particula
 #### Encapsulation/Scope
 *	[You don't have null checks as the beginning of a public method]
 (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-don't-have-null-checks-as-the-beginning-of-a-public-method)
-*	You are calling a member of a member
+*	[You are calling a member of a member] (https://github.com/reidev275/SignsYouShouldProbablyRefactor/wiki/You-are-calling-a-member-of-a-member)
 
 #### .NET specific
 *	You have a class that has to implement IDisposable
-
