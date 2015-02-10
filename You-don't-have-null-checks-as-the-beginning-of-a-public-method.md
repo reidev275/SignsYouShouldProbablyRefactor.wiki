@@ -64,8 +64,7 @@ public string Trim(string s)
 {
   if (s == null) throw new ArgumentNullException("s");
   // or
-  s = s ?? "";
-  return s.Trim();
+  return (s ?? "").Trim();
 }
 
 ```
